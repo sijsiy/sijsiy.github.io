@@ -13,7 +13,7 @@ edu: [
 
 jobs: [
   ["2021. 9. – 현재", "2021 – present", "고려대학교 학부대학 연구교수", "Research Professor, University College, Korea University"],
-  ["2019. 3. – 현재", "2019 – present", "고려대학교 정부학연구소 선임연구원", "Senior Research Fellow, Institute for Government Studies, Korea University"],
+  ["2019. 3. – 2021.", "2019 – 2021", "고려대학교 정부학연구소 선임연구원", "Senior Research Fellow, Institute for Government Studies, Korea University"],
   ["2019. 3. – 2020. 3.", "2019 – 2020", "고려대학교 행정학과 연구교수", "Research Professor, Department of Public Administration, Korea University"],
   ["2017. 3. – 2019. 3.", "2017 – 2019", "서울디지털재단 디지털정책팀 책임", "Senior Researcher, Digital Policy Team, Seoul Digital Foundation"],
   ["2012. 6. – 2017. 3.", "2012 – 2017", "한국과학기술단체총연합회 정책연구소 계장", "Researcher, Policy Research Institute, Korean Federation of Science and Technology Societies (KOFST)"],
